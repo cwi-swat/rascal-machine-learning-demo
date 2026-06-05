@@ -14,24 +14,16 @@ import Set;
 import util::Benchmark;
 import IO;
 
-@doc{
-.Synopsis 
-Compute the k nearest neighbors in the corpus to the instance point.
-
-}
+@synopsis{Compute the k nearest neighbors in the corpus to the instance point.}
 @memo
 set[Point] neighbors(set[Point] corpus, Point instance, int k) {
-  bool nearest(Point a, Point b) = nearerTo(instance, a, b);
-  
-  return {*top(k, corpus, nearest)};
+    bool nearest(Point a, Point b) = nearerTo(instance, a, b);
+    
+    return { *top(k, corpus, nearest) };
 }
-  
-private bool nearerTo(Point pivot, Point a, Point b) 
-  = dist(pivot, a) < dist(pivot, b);
-  
-@doc{
-.Synopsis Return the most frequent responses in the k nearest neighborhood of the instance point.
-}  
+
+private bool nearerTo(Point pivot, Point a, Point b) = dist(pivot, a) < dist(pivot, b);
+
+@synopsis{Return the most frequent responses in the k nearest neighborhood of the instance point.}
 set[Response] respond(set[Point] corpus, Point instance, int k)
-  = vote(neighbors(corpus, instance, k));  
-  
+    = vote(neighbors(corpus, instance, k));

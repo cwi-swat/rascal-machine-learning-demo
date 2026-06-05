@@ -1,7 +1,5 @@
-@doc{
-.Synopsis
-Example application of different machine learning algorithms to a typical dataset.
-
+@synopsis{Example application of different machine learning algorithms to a typical dataset.}
+@description{
 The example data is from the [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml), by Dua Dheeru and Efi Karra Taniskidou of
 University of California, Irvine, School of Information and Computer Sciences.
 
